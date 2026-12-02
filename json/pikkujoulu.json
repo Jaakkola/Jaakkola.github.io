@@ -1,0 +1,18 @@
+{
+"teema": "Pikkujoulu",
+"päivämäärä": {"päivä":10, "kuukausi":12, "vuosi":2026},
+"alkamisaika": {"tunti":18, "minuutti":30},
+"osoite": "Keskustori 1, 00100 Helsinki",
+"lkm": 50,
+"osallistujat": [
+    {"etunimi": "Matti",
+     "sukunimi": "Meikäläinen"
+        },
+    {"etunimi": "Maija",
+     "sukunimi": "Meikäläinen"
+        },
+    {"etunimi": "Teppo",
+     "sukunimi": "Testaaja"
+        }
+    ]   
+}       
